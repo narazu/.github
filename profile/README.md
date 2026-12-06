@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://github.com/narazu/repo">
-    <img src="assets/narazu-logo-rounded.svg" width="121" height="121" alt="Narazu">
+    <img src="assets/narazu-logo.png" width="121" height="121" alt="Narazu">
   </a>
 </p>
 
