@@ -20,13 +20,14 @@
 ---
 
 Narazu (不成, "not promoted") is a release action for software. It starts as one release script,
-split into separate actions you compose in your own workflows. Together with Linear, they move a
-release through stages, and a mutable "tip" release always points at the latest build.
+split into separate actions you compose in your own workflows. They record each deployment of a
+release, hold it back while it has a roadblock, and promote it to production when it's ready. Until
+then, the release is narazu: not promoted.
 
-- **Separate actions.** Use the steps you need, in the workflows you already have.
-- **Releases in stages.** A release moves from one stage to the next, and is promoted only when it's ready.
-- **Works with Linear.** Releases and their stages are tracked where your team plans the work.
-- **A mutable tip release.** One release that always holds the latest build, updated in place.
+- **Separate actions.** Use the steps you need, in the workflows you already have. Your workflows deploy; Narazu records.
+- **Releases in stages.** A release is deployed to your environments, roadblocked and fixed, and promoted only when it's ready.
+- **Versions from your commits.** Each release's version follows its Conventional Commits, and is tagged when it's promoted.
+- **Works with Linear.** Releases and their stages are tracked where your team plans the work, and promoted releases are published to GitHub Releases too.
 - **Open source** under the [MIT License](https://github.com/narazu/repo/blob/main/LICENSE).
 
 <h2 align="center">
