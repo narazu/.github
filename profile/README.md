@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://github.com/narazu/repo">
+  <a href="https://github.com/narazu/action">
     <img src="assets/narazu-logo.png" width="121" height="121" alt="Narazu">
   </a>
 </p>
@@ -12,9 +12,9 @@
 
 <p align="center">
   <a href="https://github.com/narazu/documentation">Documentation</a> ·
-  <a href="https://github.com/narazu/repo">Source</a> ·
-  <a href="https://github.com/narazu/repo/discussions">Discussions</a> ·
-  <a href="https://github.com/narazu/repo/blob/main/CONTRIBUTING.md">Contributing</a>
+  <a href="https://github.com/narazu/action">Source</a> ·
+  <a href="https://github.com/narazu/action/discussions">Discussions</a> ·
+  <a href="https://github.com/narazu/action/blob/main/CONTRIBUTING.md">Contributing</a>
 </p>
 
 ---
@@ -28,7 +28,7 @@ then, the release is narazu: not promoted.
 - **Releases in stages.** A release is deployed to your environments, roadblocked and fixed, and promoted only when it's ready.
 - **Versions from your commits.** Each release's version follows its Conventional Commits, and is tagged when it's promoted.
 - **Works with Linear.** Releases and their stages are tracked where your team plans the work, and promoted releases are published to GitHub Releases too.
-- **Open source** under the [MIT License](https://github.com/narazu/repo/blob/main/LICENSE).
+- **Open source** under the [MIT License](https://github.com/narazu/action/blob/main/LICENSE).
 
 <h2 align="center">
   <a href="https://www.hilma.tech">
@@ -38,4 +38,4 @@ then, the release is narazu: not promoted.
 
 Narazu is created by [Hilma](https://www.hilma.tech), tech for impact: high-tech built for the
 good of society. We build it in the open: issues, ideas and pull requests are welcome. Start with the
-[contributing guide](https://github.com/narazu/repo/blob/main/CONTRIBUTING.md).
+[contributing guide](https://github.com/narazu/action/blob/main/CONTRIBUTING.md).
